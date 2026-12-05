@@ -1,1 +1,1 @@
-python-telegram-bot==21.10
+# Uses only Python standard library; no external dependencies.
